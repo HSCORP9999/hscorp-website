@@ -73,9 +73,6 @@ export default function Home({ products }) {
     </div>
 )
 }
-
-import fs from 'fs'
-import path from 'path'
 export async function getStaticProps() {
   const productsDir = path.join(process.cwd(), 'data', 'products')
   let files = []
